@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    container_name: nakliye-panel
+    ports:
+      - "8080:8000"

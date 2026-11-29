@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Filament\Resources\FinanceEntryResource\Pages;
+
+use App\Filament\Resources\FinanceEntryResource;
+use Filament\Resources\Pages\CreateRecord;
+
+class CreateFinanceEntry extends CreateRecord
+{
+    protected static string $resource = FinanceEntryResource::class;
+
+    protected function getRedirectUrl(): string
+    {
+        return $this->getResource()::getUrl('index');
+    }
+}
